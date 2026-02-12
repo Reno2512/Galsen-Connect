@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: var(--font-lexend), ui-sans-serif, system-ui, sans-serif;
+
+  --color-primary: #17cf73;
+  --color-primary-dark: #12a65c;
+  --color-secondary: #fbbf24;
+
+  --color-background-light: #f6f8f7;
+  --color-background-dark: #112119;
+
+  --color-surface-light: #ffffff;
+  --color-surface-dark: #1a2e24;
+
+  --color-neutral-50: #f0fdf4;
+  --color-neutral-100: #dcfce7;
+  --color-neutral-200: #bbf7d0;
+  --color-neutral-300: #86efac;
+  --color-neutral-400: #4ade80;
+  --color-neutral-500: #22c55e;
+  --color-neutral-600: #16a34a;
+  --color-neutral-700: #15803d;
+  --color-neutral-800: #166534;
+  --color-neutral-900: #14532d;
+
+  --color-neutral-light: #e8ebe9;
+  --color-neutral-dark: #2a3d33;
+
+  /* Custom pattern */
+  --image-pattern: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%2317cf73' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+
+  /* Additional border radius from design */
+  --radius-xl: 0.75rem;
+  --radius-2xl: 1rem;
+}
+
+/* Custom scrollbar for clean look */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
+
+@media (prefers-color-scheme: dark) {
+    ::-webkit-scrollbar-thumb {
+        background: #334155;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+        background: #475569;
+    }
+}
